@@ -110,6 +110,16 @@
             };
         };
 
+        /**
+         * Canvasに画像を描画し、色相を回転（Hue Rotation）させます。
+         * @param {CanvasRenderingContext2D} ctx - 2D描画コンテキスト
+         * @param {number} x - 描画領域のX座標
+         * @param {number} y - 描画領域のY座標
+         * @param {number} width - 描画領域の幅
+         * @param {number} height - 描画領域の高さ
+         * @param {HTMLImageElement} sourceImage - 元の画像要素
+         * @param {number} rotation - 色相を回転させる度数 (0-360)
+         */
         const drawHueRotation = (ctx, x, y, width, height, sourceImage, rotation = 0) => {
             console.assert(sourceImage.complete);
 
